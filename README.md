@@ -19,7 +19,6 @@ Desenvolvo aplicações web com foco em **resolver problemas reais da minha regi
 
 - Desenvolvimento web full-stack com **Next.js, React e TypeScript**
 - Projetos de pesquisa e iniciação tecnológica envolvendo **dados e visão computacional**
-- Colaboração com o **LIT (Laboratório de Inovação e Tecnologia)** em sistemas para a Prefeitura de Penedo
 
 ## Projetos em destaque
 
