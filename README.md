@@ -1,7 +1,7 @@
 <h1 align="center">João Paulo Marinho Santos</h1>
 
 <p align="center">
-  Desenvolvedor full-stack · Sistemas de Informação na UFAL · Pesquisador
+  Desenvolvedor full-stack · Sistemas de Informação na UFAL
 </p>
 
 <p align="center">
@@ -17,7 +17,6 @@ Sou de Igreja Nova (AL) e técnico em Química pelo IFAL. Desenvolvo aplicaçõe
 ## Projetos
 
 - **[Acervo Digital UFAL Penedo](https://github.com/JottaP2/acervoUfal)** ([demo](https://acervoufalpenedo.vercel.app)): catálogo de livros, teses e artigos da sala de estudos. `JavaScript`
-- **[Transporte IG](https://linhanovensecom.vercel.app)**: horários do transporte intermunicipal de Igreja Nova e contato com motoristas. `Next.js` `TypeScript`
 - **[Status Commit DS](https://github.com/JottaP2/statusCommitDs)**: bot que avisa no Discord a cada push no GitHub. `Node.js` `Fastify`
 - **[Armazena Senhas](https://github.com/JottaP2/armazenaSenhas)**: protótipo para cadastro de credenciais, em desenvolvimento. `Angular` `TypeScript`
 
@@ -31,6 +30,13 @@ Sou de Igreja Nova (AL) e técnico em Química pelo IFAL. Desenvolvo aplicaçõe
 </p>
 
 ## Atividade
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JottaP2/JottaP2/output/cobrinha-dark.svg">
+    <img src="https://raw.githubusercontent.com/JottaP2/JottaP2/output/cobrinha-light.svg" width="98%" alt="Cobrinha comendo as contribuições do último ano">
+  </picture>
+</p>
 
 <p align="center">
   <picture>
@@ -50,12 +56,6 @@ Sou de Igreja Nova (AL) e técnico em Química pelo IFAL. Desenvolvo aplicaçõe
   </picture>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JottaP2/JottaP2/output/cobrinha-dark.svg">
-    <img src="https://raw.githubusercontent.com/JottaP2/JottaP2/output/cobrinha-light.svg" width="98%" alt="Cobrinha comendo as contribuições do último ano">
-  </picture>
-</p>
 
 <br>
 
