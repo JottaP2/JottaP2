@@ -45,19 +45,8 @@ Sou de Igreja Nova (AL) e técnico em Química pelo IFAL. Desenvolvo aplicaçõe
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JottaP2&theme=github_dark">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JottaP2&theme=github" width="98%" alt="Gráfico de contribuições no último ano">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JottaP2/JottaP2/output/sequencia-dark.svg">
     <img src="https://raw.githubusercontent.com/JottaP2/JottaP2/output/sequencia-light.svg" width="48%" alt="Total de contribuições e sequências de dias">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JottaP2&theme=github_dark&utcOffset=-3">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JottaP2&theme=github&utcOffset=-3" width="48%" alt="Commits por horário do dia">
   </picture>
 </p>
 
