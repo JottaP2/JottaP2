@@ -34,6 +34,17 @@ Sou de Igreja Nova (AL) e técnico em Química pelo IFAL. Desenvolvo aplicaçõe
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JottaP2/JottaP2/output/terminal-dark.svg">
+    <img src="https://raw.githubusercontent.com/JottaP2/JottaP2/output/terminal-light.svg" width="48%" alt="Terminal com informações do perfil">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JottaP2/JottaP2/output/linguagens-dark.svg">
+    <img src="https://raw.githubusercontent.com/JottaP2/JottaP2/output/linguagens-light.svg" width="48%" alt="Linguagens mais usadas nos repositórios públicos">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JottaP2&theme=github_dark">
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JottaP2&theme=github" width="98%" alt="Gráfico de contribuições no último ano">
   </picture>
@@ -41,12 +52,19 @@ Sou de Igreja Nova (AL) e técnico em Química pelo IFAL. Desenvolvo aplicaçõe
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JottaP2&theme=github_dark">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=JottaP2&theme=github" width="48%" alt="Linguagens mais usadas nos commits">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JottaP2/JottaP2/output/sequencia-dark.svg">
+    <img src="https://raw.githubusercontent.com/JottaP2/JottaP2/output/sequencia-light.svg" width="48%" alt="Total de contribuições e sequências de dias">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JottaP2&theme=github_dark&utcOffset=-3">
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=JottaP2&theme=github&utcOffset=-3" width="48%" alt="Commits por horário do dia">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JottaP2/JottaP2/output/cobrinha-dark.svg">
+    <img src="https://raw.githubusercontent.com/JottaP2/JottaP2/output/cobrinha-light.svg" width="98%" alt="Cobrinha comendo as contribuições do último ano">
   </picture>
 </p>
 
