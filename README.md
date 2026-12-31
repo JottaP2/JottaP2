@@ -12,7 +12,7 @@
 
 <br>
 
-Sou de Igreja Nova (AL) e técnico em Química pelo IFAL. Desenvolvo aplicações web para **resolver problemas reais da minha região**, como transporte intermunicipal e acesso ao acervo da universidade, e participo de projetos de pesquisa com **dados e visão computacional**.
+Sou de Igreja Nova (AL) e Desenvolvo aplicações web.
 
 ## Projetos
 
