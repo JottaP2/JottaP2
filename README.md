@@ -25,7 +25,7 @@ Sou de Igreja Nova (AL) e Desenvolvo aplicações web.
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cjava%2Cnextjs%2Creact%2Cangular%2Ctailwind%2Cnodejs%2Cflask%2Cpostgres%2Cprisma%2Cgit%2Cfigma&theme=dark">
-    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cjava%2Cnextjs%2Creact%2Cangular%2Ctailwind%2Cnodejs%2Cflask%2Cpostgres%2Cprisma%2Cgit%2Cfigma&theme=light" width="100%" alt="TypeScript, JavaScript, Python, Java, Next.js, React, Angular, Tailwind CSS, Node.js, Flask, PostgreSQL, Prisma, Git e Figma">
+    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cpy%2Cjava%2Cnextjs%2Creact%2Cangular%2Ctailwind%2Cnodejs%2Cflask%2Cpostgres%2Cprisma%2Cgit%2Cfigma&theme=light" width="100%" alt="TypeScript, JavaScript, Python, Java, Next.js, React, Angular, Tailwind CSS, Node.js, PostgreSQL, Prisma, Git e Figma">
   </picture>
 </p>
 
