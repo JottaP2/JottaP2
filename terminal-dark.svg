@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="235" viewBox="0 0 400 235" role="img" aria-label="Terminal com informações de JottaP2: Local Igreja Nova - Alagoas; No GitHub há 2 anos e 5 meses; Linguagens Python, JavaScript, HTML; Repos públicos 7; Seguidores 17; Contribuições 848">
+<style>
+text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace;font-size:12px;fill:#e6edf3}
+.dim{fill:#8b949e}.accent{fill:#3fb950}.link{fill:#58a6ff}.b{font-weight:700}
+.in{animation:in .45s ease-out both}.grow{transform-box:fill-box;transform-origin:left;animation:grow .9s cubic-bezier(.2,.8,.2,1) both}
+.cur{animation:blink 1.1s steps(1) infinite}.ring{animation:ring 1.2s ease-out both}.fire{transform-box:fill-box;transform-origin:50% 100%;animation:fire 1.4s ease-in-out infinite}
+@keyframes in{from{opacity:0;transform:translateX(-6px)}}@keyframes grow{from{transform:scaleX(0)}}@keyframes blink{50%{opacity:0}}
+@keyframes ring{from{stroke-dashoffset:239}}@keyframes fire{50%{transform:scale(1.08,1.16)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x=".5" y=".5" width="399" height="234" rx="6" fill="#0d1117" stroke="#30363d"/>
+<text x="20" y="29" class="dim" letter-spacing="1">[ TERMINAL ]</text>
+<text x="20" y="56"><tspan class="accent b">JottaP2@github</tspan><tspan class="dim">:~$</tspan> whoami</text>
+<g class="in" style="animation-delay:0.25s"><text x="20" y="82" textLength="360" xml:space="preserve"><tspan class="link">Local</tspan> <tspan class="dim" opacity=".5">......................</tspan> <tspan>Igreja Nova - Alagoas</tspan></text></g>
+<g class="in" style="animation-delay:0.40s"><text x="20" y="104" textLength="360" xml:space="preserve"><tspan class="link">No GitHub há</tspan> <tspan class="dim" opacity=".5">....................</tspan> <tspan>2 anos e 5 meses</tspan></text></g>
+<g class="in" style="animation-delay:0.55s"><text x="20" y="126" textLength="360" xml:space="preserve"><tspan class="link">Linguagens</tspan> <tspan class="dim" opacity=".5">..............</tspan> <tspan>Python, JavaScript, HTML</tspan></text></g>
+<g class="in" style="animation-delay:0.70s"><text x="20" y="148" textLength="360" xml:space="preserve"><tspan class="link">Repos públicos</tspan> <tspan class="dim" opacity=".5">.................................</tspan> <tspan>7</tspan></text></g>
+<g class="in" style="animation-delay:0.85s"><text x="20" y="170" textLength="360" xml:space="preserve"><tspan class="link">Seguidores</tspan> <tspan class="dim" opacity=".5">....................................</tspan> <tspan>17</tspan></text></g>
+<g class="in" style="animation-delay:1.00s"><text x="20" y="192" textLength="360" xml:space="preserve"><tspan class="link">Contribuições</tspan> <tspan class="dim" opacity=".5">................................</tspan> <tspan>848</tspan></text></g>
+<text x="20" y="217"><tspan class="accent b">JottaP2@github</tspan><tspan class="dim">:~$</tspan> <tspan class="cur">█</tspan></text>
+</svg>
